@@ -26,3 +26,8 @@ print()
 # The student with the highest average score.
 top_student = average_by_student.idxmax()
 print("Top student:", top_student)
+
+# prints the highest score in each subject
+Sub_highest_score  = grades.groupby('subject')['score'].max()
+print("highest score in each subject :")
+print(Sub_highest_score)
